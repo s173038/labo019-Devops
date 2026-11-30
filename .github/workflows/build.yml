@@ -1,0 +1,14 @@
+name: Build code 
+
+on:
+  push:
+   - main
+   - 'releases/**'
+
+jobs:
+  build-code:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: build npm code 
+        uses: npm build 
