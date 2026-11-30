@@ -1,19 +1,21 @@
-name: status
+name: Toon systeeminformatie
 
 on:
   push:
-    branches: ["main"]
 
 jobs:
   info:
     runs-on: ubuntu-latest
 
-  steps:
-    - name: Toon hoost
-      run: hostname
+    steps:
+      - name: Toon hostname
+        run: hostname
 
-    - name: Toon gebruiker
-      run: whoami
+      - name: Toon gebruiker
+        run: whoami
 
-    - name: Toon inhpud
-      run: ls -l
+      - name: Toon besturingssysteem
+        run: uname -a
+
+      - name: Toon inhoud van de werkmap
+        run: ls -la
