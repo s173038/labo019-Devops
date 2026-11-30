@@ -1,4 +1,4 @@
-name: build Code
+name: BuildCode
 
 on:
   pull_request:
