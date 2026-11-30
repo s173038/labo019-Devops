@@ -1,22 +1,24 @@
-name: BuildCode
+name: build
 
 on:
-  push:
+  pull_request:
     branches:
       - main
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    steps:
+      - name: Code ophalen
+        uses: actions/checkout@v4
 
-  steps:
-     - name: CodeOphalen
-       uses: actions/checkout@v4
-
-     -  name: Node.js installeren
+      - name: Node.js installeren
         uses: actions/setup-node@v4
         with:
           node-version: 24
 
-     - name: Build uitvoeren
-       run: npm build
+      - name: Dependencies installeren
+        run: npm install
+
+      - name: Build uitvoeren
+        run: npm run build
