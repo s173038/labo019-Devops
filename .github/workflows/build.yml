@@ -1,7 +1,7 @@
 name: BuildCode
 
 on:
-  pull_request:
+  push:
     branches:
       - main
 
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
 
   steps:
-     - name: Code ophalen
+     - name: CodeOphalen
        uses: actions/checkout@v4
 
      -  name: Node.js installeren
