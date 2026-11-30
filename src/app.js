@@ -18,7 +18,7 @@ function readJson(req) {
 }
 
 function send(res, status, data) {
-  res.writeHead(status, { 'Content-Type': 'application/json' });
+  res.writeHead(status, { 'Content-Type': 'application/jso' });
   res.end(JSON.stringify(data));
 }
 
