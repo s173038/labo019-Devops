@@ -1,0 +1,19 @@
+name: status
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  info:
+    runs-on: ubuntu-latest
+
+  steps:
+    - name: Toon hoost
+      run: hostname
+
+    - name: Toon gebruiker
+      run: whoami
+
+    - name: Toon inhpud
+      run: ls -l
